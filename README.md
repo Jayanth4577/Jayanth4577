@@ -5,7 +5,7 @@
 **Final-year CSE at IIIT Sri City (Class of 2027). I build full-stack products and AI agents that ask before they act.**
 
 <a href="https://www.linkedin.com/in/jayanth-erukula"><img src="https://img.shields.io/badge/LinkedIn-Connect-1f6f78?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-<a href="https://voyage-mind-jay.vercel.app"><img src="https://img.shields.io/badge/VoyageMind-Live_demo-0f2a33?style=for-the-badge" alt="VoyageMind live demo" /></a>
+<!-- <a href="https://voyage-mind-jay.vercel.app"><img src="https://img.shields.io/badge/VoyageMind-Live_demo-0f2a33?style=for-the-badge" alt="VoyageMind live demo" /></a> -->
 
 </div>
 
